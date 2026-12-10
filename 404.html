@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-m2mg/Ow2gUKQuuLCRQ/4A6WoQ3gSwTeXiptf750M8M4='; style-src 'sha256-lCpiDBlFzS2tLAUgOEW9YIgoCcJ9bA8v6AA45zcFU5I='; img-src 'self' data:; media-src 'self'; connect-src 'self'; font-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F4F1EA">
+<meta name="robots" content="noindex">
+<title>Sayfa bulunamadı · dendenle</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<style>:root{color-scheme:light only}*,:before,:after{box-sizing:border-box}body{color:#1e1e24;background:#f4f1ea;flex-direction:column;min-height:100svh;margin:0;font:1rem/1.5 -apple-system,system-ui,Segoe UI,Roboto,Noto Sans,sans-serif;display:flex}.sr{clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;margin:-1px;position:absolute;overflow:hidden}:focus-visible{outline-offset:2px;outline:2px solid #2447a8}.ust{align-items:center;height:44px;padding:0 16px;display:flex}.marka{color:#1e1e24;align-items:center;gap:8px;min-height:44px;font-size:1.0625rem;font-weight:700;text-decoration:none;display:flex}.mini{width:24px;height:20px;display:flex}.mini svg{width:50%;height:100%;display:block}.yok{color:#6b665e;margin:-12px 0 0;font-size:.9375rem;font-weight:600;line-height:1.4}main{flex-direction:column;flex:1;justify-content:center;align-items:center;gap:28px;padding:24px 20px 64px;display:flex}.sahne{width:300px;height:230px;position:relative}.denden{color:#1e1e24;cursor:pointer;background:0 0;border:0;width:110px;height:89px;padding:0;display:flex;position:absolute;bottom:0;left:40px}.denden .g{transform-origin:50% 74%;width:50%;height:100%;display:block}.denden svg,.damla svg{width:100%;height:100%;display:block}.damla{color:#2447a8;transform-origin:50% 60%;width:55px;height:89px;position:absolute;bottom:0;left:200px}.balon{background:#fff;border-radius:16px;max-width:170px;margin:0;padding:8px 13px;font-size:.9375rem;line-height:1.35;position:absolute;top:0;box-shadow:0 4px 12px #00000014}.balon:empty{visibility:hidden}.balon:before{content:"“";color:#2447a8;vertical-align:-.42em;margin-right:3px;font:400 1.5rem/0 Georgia,serif}.balon:after{content:"”";color:#2447a8;vertical-align:-.42em;margin-left:2px;font:400 1.5rem/0 Georgia,serif}.balon.sol{top:40px;left:0}.balon.sag{right:0}.dugme{color:#fff;background:#2447a8;border-radius:16px;align-items:center;min-height:52px;padding:0 28px;font-size:1.0625rem;font-weight:600;text-decoration:none;display:inline-flex}@media (prefers-reduced-motion:no-preference){.kirp .g{animation:.2s kirp}}@keyframes kirp{45%{transform:scaleY(.08)}}</style>
+</head>
+<body>
+<svg width="0" height="0" class="sr" aria-hidden="true" focusable="false"><symbol id="dd" viewBox="130 60 850 1380"><path fill="currentColor" d="M 820 118 C 870 110 890 150 860 180 C 780 250 640 330 560 430 C 500 500 470 570 530 620 C 600 680 760 720 830 820 C 900 920 890 1150 790 1260 C 700 1360 470 1390 330 1310 C 190 1230 150 1050 170 880 C 200 620 400 300 820 118 Z"/></symbol></svg>
+<header class="ust"><a class="marka" href="/"><span class="mini" aria-hidden="true"><svg viewBox="130 60 850 1380"><use href="#dd"/></svg><svg viewBox="130 60 850 1380"><use href="#dd"/></svg></span>dendenle</a></header>
+<main>
+<div class="sahne" id="sahne">
+<p class="balon sol" id="b1" aria-live="polite"></p>
+<p class="balon sag" id="b2" aria-live="polite"></p>
+<button class="denden" id="denden" type="button" aria-label="Sahneyi yeniden oynat"><span class="g"><svg viewBox="130 60 850 1380" aria-hidden="true"><use href="#dd"/></svg></span><span class="g"><svg viewBox="130 60 850 1380" aria-hidden="true"><use href="#dd"/></svg></span></button>
+<span class="damla" id="damla" aria-hidden="true"><svg viewBox="130 60 850 1380"><use href="#dd"/></svg></span>
+</div>
+<h1 class="yok">Sayfa bulunamadı</h1>
+<a class="dugme" href="/">Ana sayfa</a>
+</main>
+<script type="application/json" id="sozler">{"sozler":["İyi misin?","Galiba virgüle döndüm.","Dur, toparlayalım."],"yeniden":"Yine mi?"}</script>
+<script>(()=>{const e=JSON.parse(document.getElementById("sozler").textContent),t=matchMedia("(prefers-reduced-motion: reduce)").matches,n=document.getElementById("damla"),o=document.getElementById("denden"),r=document.getElementById("b1"),s=document.getElementById("b2"),a=e=>900+60*e.length;let d=[],l=!1;const m="translateY(0) rotate(180deg)";function c(){d.forEach(clearTimeout),d=[],r.textContent="",s.textContent="",t?n.style.setProperty("transform",m):n.animate([{transform:"translateY(0) rotate(0deg)"},{transform:"translateY(-90px) rotate(160deg)",offset:.45},{transform:"translateY(4px) rotate(190deg)",offset:.8},{transform:m}],{duration:900,easing:"cubic-bezier(.3,.6,.4,1)",fill:"forwards"});let o=t?0:1e3;const c=[[r,l?e.yeniden:e.sozler[0]],[s,e.sozler[1]],[r,e.sozler[2]]];l=!0;for(const[e,t]of c)d.push(setTimeout(()=>e.textContent=t,o)),o+=a(t)}o.addEventListener("click",()=>{o.classList.remove("kirp"),o.offsetWidth,o.classList.add("kirp"),c()}),c()})();</script>
+</body>
+</html>
