@@ -7,26 +7,26 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 ## Sınavlarda Türkçe: konu konu soru sayıları
 
 - [Sınavlarda Türkçe](https://dendenle.com.tr/sinavlar/): KPSS Lisans, KPSS Ön Lisans, KPSS Ortaöğretim, TYT, MSÜ, DGS, EKPSS ve ALES sınavlarında Türkçeden hangi konudan kaç soru çıktı? İndirilebilir konu sayımı.
-- [KPSS Lisans Türkçe](https://dendenle.com.tr/sinavlar/kpss-lisans-turkce/): Genel Yetenek · Sözel Bölüm; 30 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %50’si).
-- [KPSS Ön Lisans Türkçe](https://dendenle.com.tr/sinavlar/kpss-onlisans-turkce/): Genel Yetenek · Sözel Bölüm; 30 soru, iki yılda bir. 2018–2026 arasında sayılan 5 sınavda en çok paragrafta anlam soruldu (soruların %47’si).
-- [KPSS Ortaöğretim Türkçe](https://dendenle.com.tr/sinavlar/kpss-ortaogretim-turkce/): Genel Yetenek · Sözel Bölüm; 30 soru, iki yılda bir. 2018–2026 arasında sayılan 5 sınavda en çok paragrafta anlam soruldu (soruların %50’si).
-- [TYT Türkçe](https://dendenle.com.tr/sinavlar/tyt-turkce/): Temel Yeterlilik Testi · Türkçe Testi; 40 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %63’ü).
-- [MSÜ Türkçe](https://dendenle.com.tr/sinavlar/msu-turkce/): Türkçe Testi; 40 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %55’i).
-- [DGS Türkçe](https://dendenle.com.tr/sinavlar/dgs-turkce/): Sözel Bölüm; 50 soru, her yıl. 2018–2021 arasında sayılan 4 sınavda en çok paragrafta anlam soruldu (soruların %68’i).
-- [EKPSS Türkçe](https://dendenle.com.tr/sinavlar/ekpss-turkce/): Genel Yetenek Testi · Türkçe; 15 soru, iki yılda bir. 2018–2026 arasında sayılan 9 kitapçıkta en çok paragrafta anlam soruldu (soruların %59’u).
-- [ALES Türkçe (Sözel)](https://dendenle.com.tr/sinavlar/ales-sozel/): Sözel Testi; 50 soru, yılda üç kez. 2018–2024 arasında sayılan 13 oturumda en çok paragrafta anlam soruldu (soruların %68’i).
+- [KPSS Lisans Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/kpss-lisans-turkce/): Genel Yetenek · Sözel Bölüm; 30 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %50’si).
+- [KPSS Ön Lisans Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/kpss-onlisans-turkce/): Genel Yetenek · Sözel Bölüm; 30 soru, iki yılda bir. 2018–2026 arasında sayılan 5 sınavda en çok paragrafta anlam soruldu (soruların %47’si).
+- [KPSS Ortaöğretim Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/kpss-ortaogretim-turkce/): Genel Yetenek · Sözel Bölüm; 30 soru, iki yılda bir. 2018–2026 arasında sayılan 5 sınavda en çok paragrafta anlam soruldu (soruların %50’si).
+- [TYT Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/tyt-turkce/): Temel Yeterlilik Testi · Türkçe Testi; 40 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %63’ü).
+- [MSÜ Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/msu-turkce/): Türkçe Testi; 40 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %55’i).
+- [DGS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/dgs-turkce/): Sözel Bölüm; 50 soru, her yıl. 2018–2021 arasında sayılan 4 sınavda en çok paragrafta anlam soruldu (soruların %68’i).
+- [EKPSS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ekpss-turkce/): Genel Yetenek Testi · Türkçe; 15 soru, iki yılda bir. 2018–2026 arasında sayılan 9 kitapçıkta en çok paragrafta anlam soruldu (soruların %59’u).
+- [ALES Türkçe (Sözel) konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ales-sozel/): Sözel Testi; 50 soru, yılda üç kez. 2018–2024 arasında sayılan 13 oturumda en çok paragrafta anlam soruldu (soruların %68’i).
 
 ## Veri dosyaları
 
 - [Bütün sınavlar (CSV)](https://dendenle.com.tr/veri/turkce-soru-sayilari.csv): her satır bir oturumun bir konudaki soru sayısı ve sayının kaynak türü. Lisans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-- [KPSS Lisans Türkçe, CSV](https://dendenle.com.tr/veri/kpss-lisans-turkce.csv)
-- [KPSS Ön Lisans Türkçe, CSV](https://dendenle.com.tr/veri/kpss-onlisans-turkce.csv)
-- [KPSS Ortaöğretim Türkçe, CSV](https://dendenle.com.tr/veri/kpss-ortaogretim-turkce.csv)
-- [TYT Türkçe, CSV](https://dendenle.com.tr/veri/tyt-turkce.csv)
-- [MSÜ Türkçe, CSV](https://dendenle.com.tr/veri/msu-turkce.csv)
-- [DGS Türkçe, CSV](https://dendenle.com.tr/veri/dgs-turkce.csv)
-- [EKPSS Türkçe, CSV](https://dendenle.com.tr/veri/ekpss-turkce.csv)
-- [ALES Türkçe (Sözel), CSV](https://dendenle.com.tr/veri/ales-sozel.csv)
+- [KPSS Lisans Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/kpss-lisans-turkce.csv)
+- [KPSS Ön Lisans Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/kpss-onlisans-turkce.csv)
+- [KPSS Ortaöğretim Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/kpss-ortaogretim-turkce.csv)
+- [TYT Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/tyt-turkce.csv)
+- [MSÜ Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/msu-turkce.csv)
+- [DGS Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/dgs-turkce.csv)
+- [EKPSS Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/ekpss-turkce.csv)
+- [ALES Türkçe (Sözel) konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/ales-sozel.csv)
 
 ## Yöntem
 
