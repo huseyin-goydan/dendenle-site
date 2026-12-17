@@ -13,7 +13,7 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 - [TYT Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/tyt-turkce/): Temel Yeterlilik Testi · Türkçe Testi; 40 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %63’ü).
 - [MSÜ Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/msu-turkce/): Türkçe Testi; 40 soru, her yıl. 2018–2026 arasında sayılan 9 sınavda en çok paragrafta anlam soruldu (soruların %55’i).
 - [DGS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/dgs-turkce/): Sözel Bölüm; 50 soru, her yıl. 2023–2026 arasında sayılan 4 sınavda en çok paragrafta anlam soruldu (soruların %69’u).
-- [EKPSS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ekpss-turkce/): Genel Yetenek Testi · Türkçe; 15 soru, iki yılda bir. 2018–2026 arasında sayılan 9 kitapçıkta en çok paragrafta anlam soruldu (soruların %59’u).
+- [EKPSS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ekpss-turkce/): Genel Yetenek Testi · Türkçe; 15 soru, iki yılda bir. 2018–2026 arasında sayılan 15 kitapçıkta en çok paragrafta anlam soruldu (soruların %57’si). Sayılar Genel, Görme ve İşitme-2 kitapçığından; İşitme-1 ve Zihinsel Engelli kitapçıklarının soruları ayrı hazırlanır ve tamamı yayımlanmaz.
 - [ALES Türkçe (Sözel) konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ales-sozel/): Sözel Testi; 50 soru, yılda üç kez. 2018–2026 arasında sayılan 26 oturumda en çok paragrafta anlam soruldu (soruların %69’u).
 
 ## Veri dosyaları
