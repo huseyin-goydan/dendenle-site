@@ -1,4 +1,4 @@
-# dendenle.com.tr: bütün arama motorlarına ve yapay zekâ tarayıcılarına açık.
+# dendenle.com.tr: bütün tarayıcılara açık.
 User-agent: *
 Allow: /
 

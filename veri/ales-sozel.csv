@@ -1,105 +1,105 @@
-﻿sinav_kodu,sinav,bolum,oturum,yil,tarih,unite_kodu,unite,soru,kaynak_turu
-ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,09,Sözcükte anlam,3,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,10,Cümlede anlam,6,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,11,Paragrafta anlam,33,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,09,Sözcükte anlam,3,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,10,Cümlede anlam,6,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,11,Paragrafta anlam,33,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,09,Sözcükte anlam,1,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,10,Cümlede anlam,6,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,11,Paragrafta anlam,35,kitapçık
-ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,09,Sözcükte anlam,3,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,10,Cümlede anlam,6,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,11,Paragrafta anlam,33,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,09,Sözcükte anlam,3,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,10,Cümlede anlam,6,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,11,Paragrafta anlam,33,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,09,Sözcükte anlam,2,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,10,Cümlede anlam,8,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,11,Paragrafta anlam,32,kitapçık
-ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,09,Sözcükte anlam,2,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,10,Cümlede anlam,5,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,11,Paragrafta anlam,35,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,09,Sözcükte anlam,2,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,10,Cümlede anlam,6,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,11,Paragrafta anlam,34,kitapçık
-ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,09,Sözcükte anlam,2,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,10,Cümlede anlam,5,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,11,Paragrafta anlam,35,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,09,Sözcükte anlam,2,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,10,Cümlede anlam,7,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,11,Paragrafta anlam,33,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,09,Sözcükte anlam,2,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,10,Cümlede anlam,5,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,11,Paragrafta anlam,35,kitapçık
-ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,12,Sözel mantık,8,kitapçık
-ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,10,Cümlede anlam,6,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,11,Paragrafta anlam,34,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,09,Sözcükte anlam,3,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,11,Paragrafta anlam,34,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,10,Cümlede anlam,6,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,11,Paragrafta anlam,34,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,12,Sözel mantık,8,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,09,Sözcükte anlam,2,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,10,Cümlede anlam,5,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,11,Paragrafta anlam,35,soru soru çözüm
-ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,12,Sözel mantık,8,soru soru çözüm
+﻿sinav_kodu,sinav,bolum,oturum,yil,tarih,unite_kodu,unite,soru
+ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,09,Sözcükte anlam,3
+ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,11,Paragrafta anlam,33
+ALES,ALES,Sözel Testi,2018 ALES/1,2018,2018-05-06,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,09,Sözcükte anlam,3
+ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,11,Paragrafta anlam,33
+ALES,ALES,Sözel Testi,2018 ALES/2,2018,2018-09-30,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,09,Sözcükte anlam,1
+ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2018 ALES/3,2018,2018-11-18,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,09,Sözcükte anlam,3
+ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,11,Paragrafta anlam,33
+ALES,ALES,Sözel Testi,2019 ALES/1,2019,2019-05-05,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,09,Sözcükte anlam,3
+ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,11,Paragrafta anlam,33
+ALES,ALES,Sözel Testi,2019 ALES/2,2019,2019-09-22,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,10,Cümlede anlam,8
+ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,11,Paragrafta anlam,32
+ALES,ALES,Sözel Testi,2019 ALES/3,2019,2019-11-17,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2020 ALES/1,2020,2020-08-16,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,11,Paragrafta anlam,34
+ALES,ALES,Sözel Testi,2020 ALES/2,2020,2021-02-21,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2021 ALES/1,2021,2021-05-02,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,10,Cümlede anlam,7
+ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,11,Paragrafta anlam,33
+ALES,ALES,Sözel Testi,2021 ALES/2,2021,2021-09-19,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2021 ALES/3,2021,2021-11-21,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,11,Paragrafta anlam,34
+ALES,ALES,Sözel Testi,2022 ALES/1,2022,2022-04-17,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2022 ALES/2,2022,2022-08-21,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2022 ALES/3,2022,2022-11-20,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2023 ALES/1,2023,2023-04-16,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2023 ALES/2,2023,2023-08-20,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2023 ALES/3,2023,2023-11-19,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,09,Sözcükte anlam,3
+ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,11,Paragrafta anlam,34
+ALES,ALES,Sözel Testi,2024 ALES/1,2024,2024-04-21,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,10,Cümlede anlam,6
+ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,11,Paragrafta anlam,34
+ALES,ALES,Sözel Testi,2024 ALES/2,2024,2024-07-28,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2024 ALES/3,2024,2024-11-17,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2025 ALES/1,2025,2025-04-13,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2025 ALES/2,2025,2025-07-06,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2025 ALES/3,2025,2025-11-23,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2026 ALES/1,2026,2026-05-10,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2026 ALES/2,2026,2026-08-02,12,Sözel mantık,8
+ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,09,Sözcükte anlam,2
+ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,10,Cümlede anlam,5
+ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,11,Paragrafta anlam,35
+ALES,ALES,Sözel Testi,2026 ALES/3,2026,2026-11-29,12,Sözel mantık,8

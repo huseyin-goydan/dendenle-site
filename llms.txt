@@ -18,7 +18,7 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 
 ## Veri dosyaları
 
-- [Bütün sınavlar (CSV)](https://dendenle.com.tr/veri/turkce-soru-sayilari.csv): her satır bir oturumun bir konudaki soru sayısı ve sayının kaynak türü. Lisans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- [Bütün sınavlar (CSV)](https://dendenle.com.tr/veri/turkce-soru-sayilari.csv): her satır bir oturumun bir konudaki soru sayısı. Lisans: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 - [KPSS Lisans Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/kpss-lisans-turkce.csv)
 - [KPSS Ön Lisans Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/kpss-onlisans-turkce.csv)
 - [KPSS Ortaöğretim Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/kpss-ortaogretim-turkce.csv)
@@ -30,7 +30,7 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 
 ## Yöntem
 
-- [Nasıl saydık?](https://dendenle.com.tr/yontem/): dendenle ÖSYM sınavlarındaki Türkçe sorularını nasıl sayıyor, hangi kaynaklara dayanıyor ve kartları nasıl yazıp denetliyor? Kısa ve açık yöntem.
+- [Nasıl saydık?](https://dendenle.com.tr/yontem/): dendenle’nin sınav sayfalarındaki Türkçe soru sayıları neyi gösterir, kartlar neye göre yazılır? Kısa ve açık.
 
 ## İletişim
 
