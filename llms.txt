@@ -15,6 +15,17 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 - [DGS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/dgs-turkce/): Sözel Bölüm; 50 soru, her yıl. 2023–2026 arasında sayılan 4 sınavda en çok paragrafta anlam soruldu (soruların %69’u). Her sınavda 34–35 paragraf sorusu (ortalama 34,3), 8 sözel mantık sorusu. Sıradaki sınav: 2027-DGS, 18 Temmuz 2027.
 - [EKPSS Türkçe konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ekpss-turkce/): Genel Yetenek Testi · Türkçe; 15 soru, iki yılda bir. 2018–2026 arasında sayılan 15 kitapçıkta en çok paragrafta anlam soruldu (soruların %57’si). Her kitapçıkta 7–10 paragraf sorusu (ortalama 8,6). Ayrı bir anlatım bozukluğu sorusu hiç çıkmadı. ÖSYM’nin 2027 takviminde yok. Sayılar Genel, Görme ve İşitme-2 kitapçığından; İşitme-1 ve Zihinsel Engelli kitapçıklarının soruları ayrı hazırlanır ve tamamı yayımlanmaz.
 - [ALES Türkçe (Sözel) konuları ve soru dağılımı](https://dendenle.com.tr/sinavlar/ales-sozel/): Sözel Testi; 50 soru, yılda üç kez. 2018–2026 arasında sayılan 26 oturumda en çok paragrafta anlam soruldu (soruların %69’u). Her oturumda 32–35 paragraf sorusu (ortalama 34,3), 8 sözel mantık sorusu. Sıradaki sınav: 2027-ALES/1, 18 Nisan 2027. Sözel Testin ağırlığı sözel puanda %75, eşit ağırlıkta %50, sayısal puanda %25.
+- [Cümlede anlam](https://dendenle.com.tr/konular/cumlede-anlam/): Cümlede anlam için korku rehberi: bir sınavda en az–en çok KPSS 1–3, TYT 3–4, MSÜ 2–5, DGS 5–6, ALES 5–8, EKPSS 1–3 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Paragrafta anlam](https://dendenle.com.tr/konular/paragrafta-anlam/): Paragrafta anlam için korku rehberi: bir sınavda en az–en çok KPSS 13–15, TYT 22–26, MSÜ 21–23, DGS 34–35, ALES 32–35, EKPSS 7–10 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Sözel mantık](https://dendenle.com.tr/konular/sozel-mantik/): Sözel mantık için korku rehberi: bir sınavda en az–en çok KPSS 4, DGS 8, ALES 8 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Ses bilgisi](https://dendenle.com.tr/konular/ses-bilgisi/): Ses bilgisi için korku rehberi: bir sınavda en az–en çok KPSS 1, TYT 0–1, MSÜ 1, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Yazım kuralları](https://dendenle.com.tr/konular/yazim-kurallari/): Yazım kuralları için korku rehberi: bir sınavda en az–en çok KPSS 1–2, TYT 2, MSÜ 2–3 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Noktalama işaretleri](https://dendenle.com.tr/konular/noktalama-isaretleri/): Noktalama işaretleri için korku rehberi: bir sınavda en az–en çok KPSS 0–1, TYT 2, MSÜ 2 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Sözcükte yapı](https://dendenle.com.tr/konular/sozcukte-yapi/): Sözcükte yapı için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–2, MSÜ 0–2, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Sözcük türleri](https://dendenle.com.tr/konular/sozcuk-turleri/): Sözcük türleri için korku rehberi: bir sınavda en az–en çok KPSS 0–3, TYT 0–4, MSÜ 1–4, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Fiil ve fiilimsi](https://dendenle.com.tr/konular/fiil-ve-fiilimsi/): Fiil ve fiilimsi için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–1, MSÜ 1, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Cümlenin ögeleri ve türleri](https://dendenle.com.tr/konular/cumlenin-ogeleri-ve-turleri/): Cümlenin ögeleri ve türleri için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–2, MSÜ 1–2, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [Sözcükte anlam](https://dendenle.com.tr/konular/sozcukte-anlam/): Sözcükte anlam için korku rehberi: bir sınavda en az–en çok KPSS 1–5, TYT 3–4, MSÜ 3–4, DGS 2–3, ALES 1–3, EKPSS 0–3 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
 
 ## Veri dosyaları
 
@@ -27,6 +38,21 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 - [DGS Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/dgs-turkce.csv)
 - [EKPSS Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/ekpss-turkce.csv)
 - [ALES Türkçe (Sözel) konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/ales-sozel.csv)
+- [Cümlede anlam, CSV](https://dendenle.com.trnull)
+- [Paragrafta anlam, CSV](https://dendenle.com.trnull)
+- [Sözel mantık, CSV](https://dendenle.com.trnull)
+- [Ses bilgisi, CSV](https://dendenle.com.trnull)
+- [Yazım kuralları, CSV](https://dendenle.com.trnull)
+- [Noktalama işaretleri, CSV](https://dendenle.com.trnull)
+- [Sözcükte yapı, CSV](https://dendenle.com.trnull)
+- [Sözcük türleri, CSV](https://dendenle.com.trnull)
+- [Fiil ve fiilimsi, CSV](https://dendenle.com.trnull)
+- [Cümlenin ögeleri ve türleri, CSV](https://dendenle.com.trnull)
+- [Sözcükte anlam, CSV](https://dendenle.com.trnull)
+
+## Noktalama
+
+- [Denden işareti (〃)](https://dendenle.com.tr/denden-isareti/): Denden işareti (〃) ne işe yarar, nerede kullanılır? Tek dokunuşla kopyala, alt alta yazılan listede nasıl konduğunu gör, küçük oyunla dene.
 
 ## Yöntem
 
