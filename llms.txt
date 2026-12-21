@@ -39,18 +39,10 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 - [DGS Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/dgs-turkce.csv)
 - [EKPSS Türkçe konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/ekpss-turkce.csv)
 - [ALES Türkçe (Sözel) konuları ve soru dağılımı, CSV](https://dendenle.com.tr/veri/ales-sozel.csv)
-- [Cümlede anlam, CSV](https://dendenle.com.trnull)
-- [Paragrafta anlam, CSV](https://dendenle.com.trnull)
-- [Sözel mantık, CSV](https://dendenle.com.trnull)
-- [Ses bilgisi, CSV](https://dendenle.com.trnull)
-- [Yazım kuralları, CSV](https://dendenle.com.trnull)
-- [Noktalama işaretleri, CSV](https://dendenle.com.trnull)
-- [Sözcükte yapı, CSV](https://dendenle.com.trnull)
-- [Sözcük türleri, CSV](https://dendenle.com.trnull)
-- [Fiil ve fiilimsi, CSV](https://dendenle.com.trnull)
-- [Cümlenin ögeleri ve türleri, CSV](https://dendenle.com.trnull)
-- [Sözcükte anlam, CSV](https://dendenle.com.trnull)
-- [dendenle Premium, CSV](https://dendenle.com.trnull)
+
+## Türkçe soru bankası seçmek
+
+- [Türkçe soru bankası mı, dendenle mi?](https://dendenle.com.tr/turkce-soru-bankasi/): Türkçe soru bankası seçerken nelere bakılır, kaç tane yeter, nasıl çözülür? KPSS, TYT, MSÜ, DGS ve ALES için rehber; soru bankası ve dendenle yan yana.
 
 ## Noktalama
 
