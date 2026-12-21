@@ -26,6 +26,7 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 - [Fiil ve fiilimsi](https://dendenle.com.tr/konular/fiil-ve-fiilimsi/): Fiil ve fiilimsi için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–1, MSÜ 1, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
 - [Cümlenin ögeleri ve türleri](https://dendenle.com.tr/konular/cumlenin-ogeleri-ve-turleri/): Cümlenin ögeleri ve türleri için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–2, MSÜ 1–2, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
 - [Sözcükte anlam](https://dendenle.com.tr/konular/sozcukte-anlam/): Sözcükte anlam için korku rehberi: bir sınavda en az–en çok KPSS 1–5, TYT 3–4, MSÜ 3–4, DGS 2–3, ALES 1–3, EKPSS 0–3 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
+- [dendenle Premium](https://dendenle.com.tr/premium/): dendenle Premium: Sınırsız kart, Bütün Konular, denden ile Analiz, Bütün denemeler, İndirip internetsiz çalış. Her gün 10 kart herkese açık; Premium bir kez ödenir, kendiliğinden yenilenmez.
 
 ## Veri dosyaları
 
@@ -49,6 +50,7 @@ dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama.
 - [Fiil ve fiilimsi, CSV](https://dendenle.com.trnull)
 - [Cümlenin ögeleri ve türleri, CSV](https://dendenle.com.trnull)
 - [Sözcükte anlam, CSV](https://dendenle.com.trnull)
+- [dendenle Premium, CSV](https://dendenle.com.trnull)
 
 ## Noktalama
 
