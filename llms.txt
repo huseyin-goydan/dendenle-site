@@ -2,7 +2,43 @@
 
 > KPSS, TYT, MSÜ, DGS, ALES ve EKPSS Türkçesine kart kaydırarak hazırlan: ses bilgisinden sözel mantığa kadar özgün sorular ve kısa açıklamalar.
 
-dendenle, Türkçe sorularını kart kaydırarak çözdüren bir mobil uygulama. Her kart, bir sınav sorusunun mantığıyla yazılmış kısa bir soru; yanlış cevapta denden nedenini anlatır. Uygulama yakında App Store ve Google Play’de. Bu sitede, ÖSYM sınavlarının Türkçe sorularını konu konu saydığımız açık veri sayfaları var. Veriler CC BY 4.0 lisanslı: Kaynak göstererek kullanılabilir. dendenle bağımsızdır; ÖSYM, MEB ya da TDK ile bağlantılı değildir.
+dendenle, sınavların Türkçe sorularını telefonda kart kaydırarak çözdüren bir mobil uygulama. Kartlar ÖSYM’nin soru tiplerine göre yazıldı: Paragraf sorusunda parça kartın üstünde durur, sözel mantıkta tabloyu kartın kâğıdına elle çizersin. Yanlış cevapta denden nedenini anlatır; yanlış yaptığın soru sonra yine karşına gelir. Uygulama yakında App Store ve Google Play’de. Bu sitede, ÖSYM sınavlarının Türkçe sorularını konu konu saydığımız açık veri sayfaları var. Veriler CC BY 4.0 lisanslı: Kaynak göstererek kullanılabilir. dendenle bağımsızdır; ÖSYM, MEB ya da TDK ile bağlantılı değildir.
+
+## Uygulamada neler var?
+
+- Sorular: 5.300’ü aşkın kart. Kartı sağa kaydırırsan “Evet”, sola kaydırırsan “Hayır”, yukarı kaydırırsan “Emin değilim” dersin. Evet-hayır kartlarının yanında iki seçenekten birini seçme, boşluğa sözcük seçme, beş aday arasından seçme, paragrafta cümle seçme, cümleleri sıralama ve cümlede doğru sözcüğe dokunma kartları var.
+- Paragraf: Parça kartın üstünde sabit durur; altında aynı parçaya dair birkaç yargıyı tek tek cevaplarsın. Akışı bozan cümleyi ya da paragrafın ikiye bölüneceği yeri kartta seçer, cümleleri sürükleyip sıralarsın.
+- Sözel mantık: Tabloyu uygulamanın kâğıdına parmağınla çizersin. Sihirli kalem çizgileri düzgün tabloya, hücreye yazdığın harfleri düzgün yazıya çevirir. Aynı kurguya bağlı birkaç soruyu bu tabloyla çözersin.
+- Açıklama: Yanlış cevapta, “Emin değilim” dediğinde ya da okumadan çok hızlı cevap verdiğinde kart döner; denden nedenini kartın arkasında anlatır. “Kuralı aç” ile o konunun kuralını okuyup karta geri dönersin.
+- Tekrar: Yanlış yaptığın ve emin olmadığın sorular kaybolmaz, sonra yeniden karşına gelir. Tekrar’da bunları bir arada çözersin.
+- Konular: 6.700’ü aşkın kartla 12 ünitenin dersleri. Her ünite bir yol; her başlıkta önce kısa bir ders, sonra bir deste var. Destede yanlış yaptığın kart doğru çözene kadar geri gelir. Ünitenin sonunda ünite destesi seni bekler.
+- Denemeler: Seçtiğin sınavın Türkçe testi kadar soru (TYT’de 40, KPSS’de 30). Bitirince netini, doğru, yanlış ve boş sayını, harcadığın süreyi ve konu konu sonucunu görürsün; yanlışların ve boşların Tekrar’a düşer.
+- Analiz: Her konu, sınavında ne kadar soru çıktığına göre büyüyen bir damla; damlanın doluluğu seviyeni gösterir. Sıradaki başlığı denden önerir.
+- Her gün: Günlük hedefini konu konu kurarsın, çalıştığın günler serini büyütür. Defter’de çözdüğün kartlar, yanlışların ve kaydettiklerin durur; istersen yeniden çözersin.
+- Liderlik: Haftalık puanla ve çözdüğün sorulardan hesaplanan Derece’yle aynı sınava hazırlananlar arasındaki yerini görürsün.
+- İnternetsiz: İnternet varken telefona kart hazırlanır; bağlantı gidince çözmeye devam edersin, cevaplar internet gelince gönderilir.
+
+## Hangi sınavlar, hangi konular?
+
+- Sınavlar: KPSS Lisans, KPSS A Grubu, KPSS Ön Lisans, KPSS Ortaöğretim, YKS-TYT, MSÜ, DGS, ALES, EKPSS ve MEB-AGS. Seçtiğin sınav; gelen konuları, denemenin soru sayısını ve Analiz’deki konu ağırlıklarını belirler.
+- Üniteler: ses bilgisi; yazım kuralları; noktalama işaretleri; sözcükte yapı; sözcük türleri; fiil, fiilimsi, ek fiil ve fiilde çatı; cümlenin ögeleri ve cümlenin türleri; anlatım bozukluğu; sözcükte anlam; cümlede anlam; paragrafta anlam; sözel mantık.
+- KPSS’de bütün üniteler var. TYT, MSÜ ve EKPSS’de sözel mantık yok; ALES, DGS ve MEB-AGS’de dil bilgisi yok, anlam, paragraf ve sözel mantık var.
+
+## Ücretsiz ve Premium
+
+- Herkese: Sorular’da her gün 10 kart (tekrarlar dâhil), Konular’da her ünitenin ilk başlığı, en yeni deneme ve Liderlik.
+- Premium: Sınırsız kart, Konular’ın bütün başlıkları ve ünite desteleri, Analiz, arşivdeki bütün denemeler ve indirip internetsiz çalışma. Bir kez ödenir, kendiliğinden yenilenmez. Fiyat 1 ay ₺99,99, 1 yıl ₺399,99, 2 yıl ₺699,99; aradaki süreler sınava kalan aya göre önerilir.
+- [dendenle Premium](https://dendenle.com.tr/premium/): Premium’da açılanlar, telefondaki görünümüyle.
+- Giriş: iPhone ve Android’de Apple ya da Google hesabıyla.
+
+## Türkçe soru çöz
+
+- [Her konunun en zor Türkçe sorusu](https://dendenle.com.tr/soru-coz/): KPSS, TYT, MSÜ, DGS, ALES ve EKPSS Türkçesinde ses bilgisinden sözel mantığa her konunun en zor sorusu. Telefondaki gibi çöz, cevabı açıklamasıyla gör.
+- Sayfada ses bilgisinden sözel mantığa 11 konunun her birinden en zor soru var; paragrafta ve sözel mantıkta bir soru kümesi. Kartlar uygulamadaki gibi kaydırılarak çözülür, üye olmak gerekmez. Her sorunun cevabı ve açıklaması düz metin olarak da sayfada durur.
+
+## Kâğıtla birlikte
+
+- Telefonda, yolda ve molada dendenle; masada kitap ve kâğıt deneme. Kâğıt üstünde uzun oturmaya kitap alıştırır, ikisi birlikte iyi gider.
 
 ## Sınavlarda Türkçe: konu konu soru sayıları
 
