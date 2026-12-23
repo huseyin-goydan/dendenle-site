@@ -2,7 +2,33 @@
 
 > KPSS, TYT, MSÜ, DGS, ALES ve EKPSS Türkçesine kart kaydırarak hazırlan: ses bilgisinden sözel mantığa kadar özgün sorular ve kısa açıklamalar.
 
-dendenle, sınavların Türkçe sorularını telefonda kart kaydırarak çözdüren bir mobil uygulama. Kartlar ÖSYM’nin soru tiplerine göre yazıldı: Paragraf sorusunda parça kartın üstünde durur, sözel mantıkta tabloyu kartın kâğıdına elle çizersin. Yanlış cevapta denden nedenini anlatır; yanlış yaptığın soru sonra yine karşına gelir. Uygulama yakında App Store ve Google Play’de. Bu sitede, ÖSYM sınavlarının Türkçe sorularını konu konu saydığımız açık veri sayfaları var. Veriler CC BY 4.0 lisanslı: Kaynak göstererek kullanılabilir. dendenle bağımsızdır; ÖSYM, MEB ya da TDK ile bağlantılı değildir.
+dendenle, sınavların Türkçe sorularını telefonda kart kaydırarak çözdüren bir mobil uygulama. Kartlar ÖSYM’nin soru tiplerine göre yazıldı: Paragraf sorusunda parça kartın üstünde durur, sözel mantıkta tabloyu kartın kâğıdına elle çizersin. Yanlış cevapta denden nedenini anlatır; yanlış yaptığın soru sonra yine karşına gelir. Uygulama yakında App Store ve Google Play’de. Bu sitede üye olmadan tarayıcıda çözülen Türkçe denemeler ve her konunun en zor sorusu var. ÖSYM sınavlarında hangi konudan kaç Türkçe sorusu çıktığını gösteren açık veri sayfaları da burada. Veriler CC BY 4.0 lisanslı: Kaynak göstererek kullanılabilir. dendenle bağımsızdır; ÖSYM, MEB ya da TDK ile bağlantılı değildir.
+
+## Türkçe deneme
+
+Bu sitedeki Türkçe denemeler üye olmadan, uygulama indirmeden tarayıcıda çözülür. Sınavını seçince o sınavın Türkçe testi kadar soru gelir; bitince netini, konu konu sonucunu ve her sorunun açıklamasını görürsün.
+
+- [Türkçe deneme çöz](https://dendenle.com.tr/turkce-deneme/): KPSS, TYT, MSÜ, DGS, ALES ve EKPSS için Türkçe deneme: sınavının soru sayısında, ÖSYM’nin soru tipleriyle. Üye olmadan çöz; netini ve açıklamaları gör.
+- [Türkçe deneme 1: Siftah Denemesi](https://dendenle.com.tr/turkce-deneme/1/): KPSS Türkçe denemesi 30, TYT ve MSÜ 40, DGS ve ALES 50 soru; ÖSYM’nin soru tipleriyle. Üye olmadan çöz; netini, konu konu sonucunu ve açıklamaları gör. Yayın: 23 Aralık 2026.
+- Siftah Denemesi: 76 özgün soru; KPSS Türkçe denemesi (Lisans, A Grubu dâhil; Ön Lisans; Ortaöğretim) 30, TYT ve MSÜ Türkçe denemesi 40, DGS ve ALES 50, EKPSS ve MEB-AGS 15 soru. Bütün sorular, cevaplar ve açıklamalar sayfada düz metin olarak da durur.
+- [KPSS Lisans Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/): 30 soru. 1–4 sözcükte ve cümlede anlam, 5–6 yazım ve noktalama, 7–11 dil bilgisi, 12–26 paragraf, 27–30 sözel mantık. Ortak parçaya bağlı soru kümeleri: 20–21, 22–23 ve 24–26. 27–30. sorular aynı sözel mantık kurgusuna bağlı. Konuların sırası ve ortak parça kümeleri sınavdaki gibidir. KPSS A Grubu’nun Türkçesi bu testin aynısı.
+- [KPSS Ön Lisans Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-kpss-onlisans): 30 soru. 1–8 sözcükte ve cümlede anlam, 9–10 yazım ve noktalama, 11–13 dil bilgisi, 14–26 paragraf, 27–30 sözel mantık. Ortak parçaya bağlı soru kümeleri: 23–24 ve 25–26. 27–30. sorular aynı sözel mantık kurgusuna bağlı.
+- [KPSS Ortaöğretim Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-kpss-ortaogretim): 30 soru. 1–4 sözcükte ve cümlede anlam, 5–6 yazım ve noktalama, 7–11 dil bilgisi, 12–26 paragraf, 27–30 sözel mantık. Ortak parçaya bağlı soru kümeleri: 23–24 ve 25–26. 27–30. sorular aynı sözel mantık kurgusuna bağlı.
+- [TYT Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-tyt): 40 soru. 1–7 sözcükte ve cümlede anlam, 8–10 dil bilgisi, 11–14 yazım ve noktalama, 15–40 paragraf. Ortak parçaya bağlı soru kümeleri: 35–36, 37–38 ve 39–40. Konuların sırası ve ortak parça kümeleri sınavdaki gibidir.
+- [MSÜ Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-msu): 40 soru. 1–6 sözcükte ve cümlede anlam, 7–13 dil bilgisi, 14–17 yazım ve noktalama, 18–40 paragraf. Ortak parçaya bağlı soru kümeleri: 35–36, 37–38 ve 39–40. Konuların sırası ve ortak parça kümeleri sınavdaki gibidir.
+- [DGS Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-dgs): 50 soru. 1–42 sözcükte anlam, cümlede anlam ve paragraf, 43–50 sözel mantık. Ortak parçaya bağlı soru kümeleri: 33–34, 35–36, 37–39 ve 40–42. Sözel mantıkta iki ayrı kurgu: 43–46 ve 47–50.
+- [ALES Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-ales): 50 soru. 1–42 sözcükte anlam, cümlede anlam ve paragraf, 43–50 sözel mantık. Ortak parçaya bağlı soru kümeleri: 29–30, 31–32, 33–35, 36–38 ve 39–42. Sözel mantıkta iki ayrı kurgu: 43–46 ve 47–50.
+- [EKPSS Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-ekpss): 15 soru. 1–4 sözcükte ve cümlede anlam, 5–6 yazım ve noktalama, 7–8 dil bilgisi, 9–15 paragraf.
+- [MEB-AGS Türkçe denemesi](https://dendenle.com.tr/turkce-deneme/1/#sinav-meb-ags): 15 soru. 1–4 sözcükte ve cümlede anlam, 5–11 paragraf, 12–15 sözel mantık. 12–15. sorular aynı sözel mantık kurgusuna bağlı.
+- ÖSYM’nin soru mantığı: Her soru beş seçenekli ve tek doğru cevaplıdır; ÖSYM’nin Türkçe testlerinde sorduğu bir soru tipinin mantığıyla yeni yazıldı. 76 soruda 36 ayrı soru tipi var; sayfadaki soru listesinde her sorunun tipi üstünde yazar: boşluk doldurma, altı çizili söz, ayraç içindeki açıklama, çok anlamlılık, cümleden çıkarım, sözleri sıralama, anlamca aynı doğrultuda cümle, cümlede anlatılmak istenen, numaralı cümleler, ses olayları, kalıplaşmış sözlerin yazımı, “de”, “ki”, “mi”nin yazımı, virgül ve noktalı virgül, iki nokta ve öbür işaretler, iyelik eki, yapım eki, sözcük türleri, fiilimsiler, ögelerin dizilişi, akışı bozan cümle, cümle sıralama, paragrafı ikiye bölme, paragraf tamamlama, anlatım yolları, altı çizili sözün yorumu, ulaşılabilen yargı, ana düşünce, değinilmeyen konu, parçadan bilgi bulma, ulaşılamayan yargı, yazarın söylemesi beklenmeyen yargı, düşünceyi destekleyen örnek, kesin doğru, olabilirlik (öncüllü), ek bilgiyle kesin doğru ve yeterli bilgi. Altı çizili sözde anlamı bağlamdan çıkarmak, paragrafta yazarın söylediğini söylemediğinden ayırmak, sözel mantıkta bütün koşulları birlikte işletmek ölçülür. Soru kökleri sınavda alışılan kalıplarla sorulur; parçalar, seçenekler ve açıklamalar özgündür. ÖSYM’nin parçaları ya da soruları kullanılmadı.
+- Sınav düzeni: Her sınavın denemesinde soru sayısı o sınavın Türkçe testindeki kadardır. KPSS Lisans, TYT ve MSÜ denemelerinde konuların sırası ve ortak parça kümeleri de sınavdaki gibidir. Denemedeki paragraf sorusu sayısı 2018–2026 sınavlarındaki aralığın içinde: KPSS Lisans 15 (14–15), KPSS Ön Lisans 13 (13–15), KPSS Ortaöğretim 15 (her sınavda 15), TYT 26 (22–26), MSÜ 23 (21–23), ALES 35 (32–35), EKPSS 7 (7–10). KPSS, TYT, MSÜ ve EKPSS Türkçesinde ayrı bir anlatım bozukluğu sorusu çıkmadı; denemede de yok.
+- Nasıl çözülür: Sorular telefon ekranındaki gibi kart kart gelir. Süre ileri sayar, sınırı yoktur; sayfa arka plandayken durur. Bitince net (dört yanlış bir doğruyu götürür), konu konu doğru, yanlış ve boş sayısı ve her sorunun açıklaması görünür. Cevaplar tarayıcıda kalır, hiçbir yere gönderilmez.
+- Uygulamada daha fazlası: Sitedeki denemeler uygulamadakilerden ayrıdır. dendenle uygulamasında seçtiğin sınavın soru sayısında başka denemeler var; en yeni deneme ücretsiz sürümde de açık, geçmiş denemelerin hepsi Premium’da. Bitirdiğin denemenin yanlışları ve boşları Tekrar’a düşer. Uygulama yakında App Store ve Google Play’de.
+
+## Türkçe soru çöz
+
+- [Her konunun en zor Türkçe sorusu](https://dendenle.com.tr/soru-coz/): KPSS, TYT, MSÜ, DGS, ALES ve EKPSS Türkçesinde ses bilgisinden sözel mantığa her konunun en zor sorusu. Telefondaki gibi çöz, cevabı açıklamasıyla gör.
+- Sayfada ses bilgisinden sözel mantığa 11 konunun her birinden en zor soru var; paragrafta ve sözel mantıkta bir soru kümesi. Kartlar uygulamadaki gibi kaydırılarak çözülür, üye olmak gerekmez. Her sorunun cevabı ve açıklaması düz metin olarak da sayfada durur.
 
 ## Uygulamada neler var?
 
@@ -31,23 +57,6 @@ dendenle, sınavların Türkçe sorularını telefonda kart kaydırarak çözdü
 - [dendenle Premium](https://dendenle.com.tr/premium/): Premium’da açılanlar, telefondaki görünümüyle.
 - Giriş: iPhone ve Android’de Apple ya da Google hesabıyla.
 
-## Türkçe soru çöz
-
-- [Her konunun en zor Türkçe sorusu](https://dendenle.com.tr/soru-coz/): KPSS, TYT, MSÜ, DGS, ALES ve EKPSS Türkçesinde ses bilgisinden sözel mantığa her konunun en zor sorusu. Telefondaki gibi çöz, cevabı açıklamasıyla gör.
-- Sayfada ses bilgisinden sözel mantığa 11 konunun her birinden en zor soru var; paragrafta ve sözel mantıkta bir soru kümesi. Kartlar uygulamadaki gibi kaydırılarak çözülür, üye olmak gerekmez. Her sorunun cevabı ve açıklaması düz metin olarak da sayfada durur.
-
-## Türkçe deneme
-
-- [Türkçe deneme çöz](https://dendenle.com.tr/turkce-deneme/): KPSS Türkçe denemesi, TYT Türkçe denemesi ve MSÜ, DGS, ALES, EKPSS denemeleri: sınavının soru sayısında telefondaki gibi çöz, netini gör.
-- [Türkçe deneme 1: Siftah Denemesi](https://dendenle.com.tr/turkce-deneme/1/): KPSS Türkçe denemesi 30, TYT ve MSÜ 40, DGS ve ALES 50 soru, sınavdaki konu sırasıyla. Telefondaki gibi çöz; netini ve konu konu sonucunu gör.
-- Denemede 76 özgün soru var; sınav seçilince o sınavın soru sayısı ve sırasıyla dizilir: KPSS Türkçe denemesi (Lisans, A Grubu dâhil; Ön Lisans; Ortaöğretim) 30, TYT ve MSÜ Türkçe denemesi 40, DGS ve ALES 50, EKPSS ve MEB-AGS 15 soru. Sorular ÖSYM’nin Türkçe testlerindeki soru tiplerine göre yazıldı: altı çizili söz, boşluk doldurma, cümleden çıkarım, ana düşünce, ulaşılabilen ve ulaşılamayan yargı, akışı bozan cümle, ortak parçaya bağlı sorular ve sözel mantık kurgusu. Telefondaki gibi çözülür, üye olmak gerekmez; bitince net (dört yanlış bir doğruyu götürür), konu konu doğru, yanlış ve boş sayısı ve her sorunun açıklaması görünür. Sorular, cevaplar ve açıklamalar sayfada düz metin olarak da durur.
-- ÖSYM düzenine yakınlık: Her sınavın denemesi o sınavın Türkçe testindeki düzeni izler; soru sayısı, konuların sırası ve ortak parçaya bağlı soru kümeleri sınavdaki gibidir. Örneğin TYT’de 1–7. sorular sözcük ve cümle, 8–10. sorular dil bilgisi, 11–14. sorular yazım ve noktalama, 15–40. sorular paragraf; DGS ve ALES sekiz soruluk sözel mantık kurgusuyla biter, KPSS’de de dört soruluk sözel mantık vardır. Her soru, ÖSYM’nin Türkçe testlerinde sorduğu bir soru tipinin mantığıyla yeni yazıldı: beş seçenekli, tek doğru cevaplı; altı çizili sözde bağlam, paragrafta yazarın gerçekten söylediği ile söylemediği, sözel mantıkta bütün koşulların birlikte işletilmesi ölçülür. ÖSYM’nin metinleri ya da soruları kullanılmadı.
-- Uygulamada daha fazlası: dendenle’de seçtiğin sınavın soru sayısında başka denemeler var. En yeni deneme ücretsiz sürümde de açık, geçmiş denemelerin hepsi Premium’da. Bitirdiğin denemenin yanlışları ve boşları Tekrar’a düşer.
-
-## Kâğıtla birlikte
-
-- Telefonda, yolda ve molada dendenle; masada kitap ve kâğıt deneme. Kâğıt üstünde uzun oturmaya kitap alıştırır, ikisi birlikte iyi gider.
-
 ## Sınavlarda Türkçe: konu konu soru sayıları
 
 - [Yıllara göre Türkçe soru dağılımı](https://dendenle.com.tr/sinavlar/): KPSS Lisans, KPSS Ön Lisans, KPSS Ortaöğretim, TYT, MSÜ, DGS, EKPSS ve ALES sınavlarında Türkçeden hangi konudan kaç soru çıktı? İndirilebilir konu sayımı.
@@ -70,7 +79,6 @@ dendenle, sınavların Türkçe sorularını telefonda kart kaydırarak çözdü
 - [Fiil ve fiilimsi](https://dendenle.com.tr/konular/fiil-ve-fiilimsi/): Fiil ve fiilimsi için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–1, MSÜ 1, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
 - [Cümlenin ögeleri ve türleri](https://dendenle.com.tr/konular/cumlenin-ogeleri-ve-turleri/): Cümlenin ögeleri ve türleri için korku rehberi: bir sınavda en az–en çok KPSS 0–2, TYT 0–2, MSÜ 1–2, EKPSS 0–1 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
 - [Sözcükte anlam](https://dendenle.com.tr/konular/sozcukte-anlam/): Sözcükte anlam için korku rehberi: bir sınavda en az–en çok KPSS 1–5, TYT 3–4, MSÜ 3–4, DGS 2–3, ALES 1–3, EKPSS 0–3 soru (2018–2026); ÖSYM’nin sık sorduğu soru tipleri, tuzaklar, plan ve bir deneme kartı.
-- [dendenle Premium](https://dendenle.com.tr/premium/): dendenle Premium: Sınırsız kart, Bütün Konular, denden ile Analiz, Bütün denemeler, İndirip internetsiz çalış. Her gün 10 kart herkese açık; Premium bir kez ödenir, kendiliğinden yenilenmez.
 
 ## Veri dosyaları
 
@@ -87,6 +95,10 @@ dendenle, sınavların Türkçe sorularını telefonda kart kaydırarak çözdü
 ## Türkçe soru bankası seçmek
 
 - [Türkçe soru bankası mı, dendenle mi?](https://dendenle.com.tr/turkce-soru-bankasi/): Türkçe soru bankası seçerken nelere bakılır, kaç tane yeter, nasıl çözülür? KPSS, TYT, MSÜ, DGS ve ALES için rehber; soru bankası ve dendenle yan yana.
+
+## Kâğıtla birlikte
+
+- Telefonda, yolda ve molada dendenle; masada kitap ve kâğıt deneme. Kâğıt üstünde uzun oturmaya kitap alıştırır, ikisi birlikte iyi gider.
 
 ## Noktalama
 
