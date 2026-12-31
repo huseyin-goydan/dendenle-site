@@ -58,10 +58,13 @@ Bu sitedeki Türkçe denemeler üye olmadan, uygulama indirmeden tarayıcıda ç
 
 ## LGS Türkçe (8. sınıf)
 
-- Sorular: 700’ü aşkın kart, 17 konu. Fiilimsiler, cümlenin ögeleri, söz sanatları, paragraf, grafik ve tablo, sözel mantık, yazım ve noktalama bunların arasında. Kartların çoğu, dört seçenekten birini seçtiğin sorulardır.
-- Konular: Altı ünitenin dersleri tamam; kalanlar sırayla ekleniyor.
+- [LGS Türkçe konuları ve örnek sorular](https://dendenle.com.tr/lgs/): Sınavın tarihi ve kuralları, 17 konu ve cevabı açıklamalı yedi örnek soru.
+- Sınav günü: 13 Haziran 2027 Pazar (Kaynak: [MEB 2027 yılı sınav uygulama takvimi](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2026_10/6ae1f9bdee789687307821_2027_YILI_SINAV_UYGULAMA_TAKVIMI.pdf)).
+- Sınav: Türkçeden 20 soru var, her soruda dört seçenek. Türkçe, 50 soruluk ve 75 dakikalık sözel oturumun içinde. Üç yanlış bir doğruyu götürür. Türkçenin katsayısı 4. Kurallar [MEB 2026 LGS kılavuzundan](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2026_04/69cfb9daaf8f2557696260_LGS_Basvuru_ve_Uygulama_K%C4%B1lavuzu_2026.pdf).
+- Konular: Sözcük (Sözcükte Anlam; Söz Sanatları), Cümle (Cümlede Anlam), Paragraf ve metin (Paragrafta Anlam; Anlatım Biçimleri ve Düşünceyi Geliştirme Yolları; Metin Türleri; Hikâye Unsurları), Görsel ve mantık (Grafik, Tablo, Çizelge; Görsel ve Şema; Sözel Mantık), Dil bilgisi (Fiilimsiler; Cümlenin Ögeleri; Cümle Türleri; Fiilde Çatı; Anlatım Bozukluğu), Yazım ve noktalama (Yazım Kuralları; Noktalama İşaretleri).
+- Uygulamadaki sorular: 700’ü aşkın kart; 17 konunun hepsinden soru var. Kartların çoğu, dört seçenekten birini seçtiğin sorulardır.
+- Uygulamadaki dersler: Altı konunun dersleri tamam: Sözcükte Anlam, Söz Sanatları, Cümlede Anlam, Paragrafta Anlam, Fiilimsiler ve Cümlenin Ögeleri. Dokuz konunun ilk dersi açık. Hikâye Unsurları ile Görsel ve Şema konularının dersi henüz yok. Paragrafta Yapı’nın da ilk dersi açık; soruları Paragrafta Anlam’ın içinde. Eksik dersler sırayla ekleniyor.
 - Deneme: Bir deneme var, LGS’deki gibi 20 soru.
-- Sınav günü: 13 Haziran 2027 ([MEB 2027 yılı sınav uygulama takvimi](https://odsgm.meb.gov.tr/meb_iys_dosyalar/2026_10/6ae1f9bdee789687307821_2027_YILI_SINAV_UYGULAMA_TAKVIMI.pdf)).
 
 ## Ücretsiz ve Premium
 
