@@ -64,7 +64,7 @@ Bu sitedeki Türkçe denemeler üye olmadan, uygulama indirmeden tarayıcıda ç
 - Konular: Sözcük (Sözcükte Anlam; Söz Sanatları), Cümle (Cümlede Anlam), Paragraf ve metin (Paragrafta Anlam; Anlatım Biçimleri ve Düşünceyi Geliştirme Yolları; Metin Türleri; Hikâye Unsurları), Görsel ve mantık (Grafik, Tablo, Çizelge; Görsel ve Şema; Sözel Mantık), Dil bilgisi (Fiilimsiler; Cümlenin Ögeleri; Cümle Türleri; Fiilde Çatı; Anlatım Bozukluğu), Yazım ve noktalama (Yazım Kuralları; Noktalama İşaretleri).
 - Uygulamadaki sorular: 700’ü aşkın kart; 17 konunun hepsinden soru var. Kartların çoğu, dört seçenekten birini seçtiğin sorulardır.
 - Uygulamadaki dersler: Altı konunun dersleri tamam: Sözcükte Anlam, Söz Sanatları, Cümlede Anlam, Paragrafta Anlam, Fiilimsiler ve Cümlenin Ögeleri. Dokuz konunun ilk dersi açık. Hikâye Unsurları ile Görsel ve Şema konularının dersi henüz yok. Paragrafta Yapı’nın da ilk dersi açık; soruları Paragrafta Anlam’ın içinde. Eksik dersler sırayla ekleniyor.
-- Deneme: İki deneme var: Her Şey Yeni Başlıyor Denemesi ve Adım Adım Denemesi. Her birinde LGS’deki gibi 20 soru bulunur. En yenisi herkese açık, geçmiş denemeler Premium’da.
+- Deneme: Bir deneme var, LGS’deki gibi 20 soru.
 
 ## Ücretsiz ve Premium
 
